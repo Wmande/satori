@@ -142,9 +142,13 @@ export default function Page() {
                   Sarabi by Nairobi
                 </span>
 
-                <h1 className="mt-6 text-4xl sm:text-5xl lg:text-6xl font-light uppercase tracking-tight leading-tight">
-                  Find your next home in Nairobi's finest neighborhoods.
-                </h1>
+        
+
+<h1 className="mt-6 text-4xl sm:text-5xl lg:text-6xl font-light uppercase tracking-tight leading-tight">
+  Find your next home in Nairobi&apos;s finest neighborhoods.
+</h1>
+
+
               </div>
 
               <p className="text-base font-light sm:text-lg text-zinc-300 max-w-2xl leading-8">
@@ -244,7 +248,7 @@ export default function Page() {
               </p>
 
               <p className="text-zinc-600 text-sm">
-                Hit "Create listing" to add your first property.
+                Hit &quot;Create listing&quot; to add your first property.
               </p>
             </div>
           ) : (
