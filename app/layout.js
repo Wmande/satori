@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "Satori by Koba",
-  description: "Get ready to elevate your style",
+  title: "Sarabi Rentals",
+  description: "Premium managed rentals and curated listings in Nairobi.",
 };
 
 export default function RootLayout({ children }) {

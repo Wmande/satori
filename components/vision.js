@@ -62,7 +62,7 @@ export default function Vision() {
                   className="relative h-64 sm:h-80 lg:h-full min-h-[300px] lg:min-h-[400px] bg-neutral-300"
                 >
                   <Image
-                    src="/banner.jpg"
+                    src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=800&q=80"
                     alt="Mission"
                     fill
                     className="object-cover"
@@ -80,7 +80,7 @@ export default function Vision() {
                     What&apos;s our aim?
                   </h2>
                   <p className="text-lg sm:text-xl lg:text-2xl text-neutral-200 leading-relaxed">
-                    To create mindful fashion that inspires confidence, self-expression, and conscious living — piece for peace.
+                    To provide exceptional short-term rental experiences that combine luxury, authentic local culture, and unparalleled hospitality — creating unforgettable moments for travelers from around the world.
                   </p>
                 </motion.div>
               </div>
@@ -104,7 +104,7 @@ export default function Vision() {
                     Our target?
                   </h2>
                   <p className="text-lg sm:text-xl lg:text-2xl text-neutral-200 leading-relaxed">
-                    To become a global symbol of style and self-awareness, where every garment tells a story of purpose, identity, and positive impact.
+                    To become the world&apos;s most trusted luxury rental platform, where every property reflects our commitment to excellence, cultural authenticity, and creating transformative travel experiences.
                   </p>
                 </motion.div>
 
@@ -114,7 +114,7 @@ export default function Vision() {
                   className="relative h-64 sm:h-80 lg:h-full min-h-[300px] lg:min-h-[400px] bg-neutral-300 order-1 lg:order-2"
                 >
                   <Image
-                    src="/onec.jpeg"
+                    src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&q=80"
                     alt="Vision"
                     fill
                     className="object-cover"

@@ -6,59 +6,59 @@ import Image from "next/image";
 export default function Mark() {
  const items = [
     {
-      image: "/chikara12.jpeg",
-      title: "Chikara 12",
-      description: "Premium winter jacket made in Canada."
+      image: "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800&q=80",
+      title: "Modern Studio",
+      description: "Sleek contemporary design with minimalist aesthetics."
     },
     {
-      image: "/chikaraMali.jpeg",
-      title: "Chikara Mali",
-      description: "Stylish Shirt."
+      image: "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=800&q=80",
+      title: "Urban Loft",
+      description: "Industrial-chic living with soaring ceilings."
     },
     {
-      image: "/sat1.jpeg",
-      title: "By Satori",
-      description: ""
+      image: "https://images.unsplash.com/photo-1523217311519-3580fba3c946?w=800&q=80",
+      title: "Luxury Penthouse",
+      description: "Premium finishes with panoramic city views."
     },
     {
-      image: "/chikaraLevel.jpeg",
-      title: "Chikara Level",
-      description: "Stylish Shirt coat inspired by French fashion."
+      image: "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800&q=80",
+      title: "Scandinavian Haven",
+      description: "Clean lines and warm wooden accents throughout."
     },
      {
-      image: "/sat3.jpeg",
-      title: "By Satori",
-      description: ""
+      image: "https://images.unsplash.com/photo-1565183938294-e0f9a2e6e0f0?w=800&q=80",
+      title: "Boutique Apartment",
+      description: "Curated design with artistic cultural elements."
     },
     {
-      image: "/chikaraNia.jpeg",
-      title: "Chikara Nia",
-      description: ""
+      image: "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800&q=80",
+      title: "Cozy Studio",
+      description: "Intimate space perfect for solo travelers and creatives."
     },
     {
-      image: "/chikaraSnow.jpeg",
-      title: "Chikara Snow",
-      description: ""
+      image: "https://images.unsplash.com/photo-1493857671505-72967e2e2760?w=800&q=80",
+      title: "Family Suite",
+      description: "Spacious rooms with modern amenities for groups."
     },
     {
-      image: "/chikaraSw.jpeg",
-      title: "Chikara Sw",
-      description: ""
+      image: "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&q=80",
+      title: "Designer Flat",
+      description: "Award-winning interior with bespoke furnishings."
     },
     {
-      image: "/chikara09.jpeg",
-      title: "Chikara 09",
-      description: "Jacket inspired by French fashion."
+      image: "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=800&q=80",
+      title: "Downtown Residence",
+      description: "Vibrant neighborhood location near dining and culture."
     },
      {
-      image: "/sat2.jpeg",
-      title: "By Satori",
-      description: ""
+      image: "https://images.unsplash.com/photo-1565183938294-e0f9a2e6e0f0?w=800&q=80",
+      title: "Garden Retreat",
+      description: "Natural light and outdoor access in serene setting."
     },
     {
-      image: "/chikara1.jpeg",
-      title: "Chikara 1",
-      description: "Casual everyday hoodie, made in Germany."
+      image: "https://images.unsplash.com/photo-1523217311519-3580fba3c946?w=800&q=80",
+      title: "Premium Flat",
+      description: "High-end appliances and luxury bathroom amenities."
     }
   ];
 

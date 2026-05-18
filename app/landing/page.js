@@ -1,9 +1,8 @@
 "use client";
-import React from 'react'
 import { motion } from "framer-motion";
+import Link from "next/link";
 
-
-export default function page() {
+export default function Landing() {
   return (
     <div>
        <motion.div
@@ -16,23 +15,26 @@ export default function page() {
       animate={{ x: 0, opacity: 1 }}             // slide into place
       transition={{ duration: 0.6, ease: "easeOut" }}
     >
-      <div>Satori<span className='h-2 w-[30px] bg-neutral-200'></span></div>
+      <div className='flex flex-col gap-2'>
+        <span className='text-5xl sm:text-6xl lg:text-7xl font-black uppercase tracking-[-0.05em] text-white'>SARABI</span>
+        <span className='max-w-xs text-sm uppercase tracking-[0.35em] text-amber-200'>Nairobi rental homes</span>
+      </div>
     </motion.div>
 
         <motion.div 
-        className='bg-neutral-400 h-[100px] sm:h-[120px] md:h-[150px] lg:h-[200px]
+        className='bg-gradient-to-br from-amber-300/15 via-amber-400/10 to-zinc-900/50 h-[100px] sm:h-[120px] md:h-[150px] lg:h-[200px]
         rounded-r-2xl 
-                   text-3xl sm:text-6xl md:text-6xl lg:text-8xl 
-                   uppercase flex justify-end font-bold mb-4 
+                   text-3xl sm:text-6xl md:text-6xl lg:text-7xl 
+                   uppercase flex justify-end items-center font-bold mb-4 
                    pr-6 sm:pr-12 md:pr-16 lg:pr-24 
                    pt-2 sm:pt-3 md:pt-3 lg:pt-4'
         initial={{ x: "-100vw", opacity: 0 }} 
         animate={{ x: 0, opacity: 1 }}             // slide into place
         transition={{ duration: 0.6, ease: "easeOut" }}
         >  
-            <p className='text-[#836953]'>
-              By <span className="border-b-2 border-gray-800">Koba</span>
-            </p>  
+            {/* <p className='text-amber-950'>
+              By <span className="border-b-2 border-amber-800">Sarabi</span>
+            </p>   */}
         </motion.div>
           <motion.div
         className="flex justify-center mt-12 sm:mt-12 lg:mt-12"
@@ -44,7 +46,7 @@ export default function page() {
           ease: "easeOut" 
         }}
       >
-        <button className="group relative px-8 sm:px-12 py-3 sm:py-4 
+        <Link href="/listings" className="cursor-pointer group relative px-8 sm:px-12 py-3 sm:py-4 
                           text-white text-lg sm:text-xl lg:text-2xl 
                           font-medium uppercase tracking-wider
                           bg-white/10 backdrop-blur-md
@@ -62,13 +64,13 @@ export default function page() {
                           blur-xl transition-opacity duration-500"></span>
           
           {/* Text */}
-          <span className="relative z-10 text-[#836953]">Karibu</span>
+          <span className="relative z-10 text-amber-200">Explore</span>
           
           {/* Animated border glow */}
           <span className="absolute inset-0 rounded-full 
                           animate-pulse
                           shadow-[inset_0_0_20px_rgba(255,255,255,0.2)]"></span>
-        </button>
+        </Link>
       </motion.div>
     </div>
   )

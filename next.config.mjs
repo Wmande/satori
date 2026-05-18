@@ -1,11 +1,17 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   images: {
-       unoptimized: true, // if using static export
-     },
-  //    images: {
-  //   domains: ["www.pinterest.com", "i.pinimg.com"], // allow images from pinterest
-  // },
+    remotePatterns: [
+      {
+        protocol: 'https',
+        hostname: 'images.unsplash.com',
+      },
+      {
+        protocol: 'https',
+        hostname: 'unsplash.com',
+      },
+    ],
+  },
 };
 
 export default nextConfig;
